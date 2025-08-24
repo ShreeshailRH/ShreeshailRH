@@ -7,7 +7,7 @@
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## Tech Stack & Skills
 - **Languages:** Golang, MySQL, AWS 
 - **Backend Development:** REST APIs, Microservices, SQL (MySQL, PostgreSQL)  
 - **Monitoring & Observability:** Prometheus, Grafana, ELK Stack, Alerting Systems  
@@ -16,21 +16,21 @@
 
 ---
 
-## 🚀 What I’m Working On
+## What I’m Working On
 - Building backend projects in **Go (CRUD APIs, Bus Booking System, Monitoring Integrations)**  
 - Enhancing my knowledge in **system design and cloud-native architectures**  
 - Sharing open-source projects that combine monitoring + backend skills  
 
 ---
 
-## 🌱 Learning Goals
+## Learning Goals
 - Advanced **Golang concepts** (concurrency, gRPC, design patterns)  
 - **Distributed systems & observability**  
 - Contributing to open-source Go projects  
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 - 📧 shreeshailrh92@gmail.com
 
 ---
